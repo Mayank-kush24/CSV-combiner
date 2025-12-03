@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSV Combiner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>CSV Combiner</h1>
+            <p class="subtitle">Combine multiple CSV files into one</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <div class="section-header">
+                    <h2>CSV Files</h2>
+                    <button id="addFileBtn" class="btn btn-primary">+ Add Files</button>
+                </div>
+                
+                <div id="dropZone" class="drop-zone">
+                    <div class="drop-zone-content">
+                        <div class="drop-icon">📁</div>
+                        <h3>Drag & Drop CSV Files Here</h3>
+                        <p>or click to browse</p>
+                        <input type="file" id="fileInput" multiple accept=".csv" style="display: none;">
+                    </div>
+                </div>
+
+                <div id="fileList" class="file-list"></div>
+            </div>
+
+            <div class="action-section">
+                <button id="combineBtn" class="btn btn-success btn-large">
+                    Combine CSVs
+                </button>
+                <div id="status" class="status"></div>
+            </div>
+
+            <div id="resultSection" class="result-section hidden">
+                <div class="result-header">
+                    <h2>Combined Result</h2>
+                    <div class="result-stats" id="resultStats"></div>
+                </div>
+                <div class="result-actions">
+                    <button id="downloadBtn" class="btn btn-download">
+                        Download Combined CSV
+                    </button>
+                    <button id="previewBtn" class="btn btn-secondary">
+                        Preview
+                    </button>
+                </div>
+                <div id="preview" class="preview hidden"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
